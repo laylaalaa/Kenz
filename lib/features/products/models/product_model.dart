@@ -50,3 +50,43 @@ class ProductModel {
     };
   }
 }
+
+extension ProductLocalization on ProductModel {
+  String getLocalizedDescription(BuildContext context) {
+    final isArabic = Localizations.localeOf(context).languageCode == 'ar';
+    if (!isArabic) {
+      return description.isNotEmpty
+          ? description
+          : 'High quality product crafted for everyday use.';
+    }
+
+    switch (id) {
+      case 101:
+        return 'ساعة يد كوارتز فاخرة مع حزام من الستانلس ستيل.';
+      case 102:
+        return 'حذاء رياضي فاخر للجري عالي الأداء.';
+      case 103:
+        return 'سماعات أذن لاسلكية بتقنية إلغاء الضوضاء.';
+      case 104:
+        return 'تلفزيون ذكي شاشة OLED فائقة الدقة 4K Ultra HD.';
+      case 105:
+        return 'هودي أنيق ودافئ للجنسين بطانة صوفية.';
+      case 106:
+        return 'جاكيت شتوي عصري معزول للاستخدام الخارجي.';
+      default:
+        if (category.contains('watch')) {
+          return 'ساعة أنيقة وعالية الجودة مصممة لتناسب إطلالتك اليومية.';
+        } else if (category.contains('shoe')) {
+          return 'حذاء مريح وأنيق مصمم خصيصاً لراحة قدميك طوال اليوم.';
+        } else if (category.contains('electronic') || category.contains('mobile')) {
+          return 'جهاز إلكتروني ذكي بتقنيات حديثة وعالية الأداء.';
+        } else if (category.contains('shirt') || category.contains('men')) {
+          return 'ملابس عصرية مصنوعة من أجود الخامات لضمان الراحة والأناقة.';
+        }
+        return description.isNotEmpty
+            ? description
+            : 'منتج عالي الجودة مصمم بعناية للاستخدام اليومي.';
+    }
+  }
+}
+

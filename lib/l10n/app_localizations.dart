@@ -188,7 +188,7 @@ abstract class AppLocalizations {
   /// No description provided for @my_profile.
   ///
   /// In en, this message translates to:
-  /// **'My Profile'**
+  /// **'Your Profile'**
   String get my_profile;
 
   /// No description provided for @edit_profile.

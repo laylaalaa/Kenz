@@ -55,7 +55,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'Tap the heart icon on any product to save it here.';
 
   @override
-  String get my_profile => 'My Profile';
+  String get my_profile => 'Your Profile';
 
   @override
   String get edit_profile => 'Edit Profile';

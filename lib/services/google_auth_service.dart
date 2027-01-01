@@ -43,6 +43,9 @@ class GoogleAuthService {
 
   static String _setupHint(Object error) {
     final text = error.toString();
+    if (text.contains('serverClientId must be provided') || text.contains('clientConfigurationError')) {
+      return 'Google Sign-In requires a serverClientId. Please configure your Google Client ID.';
+    }
     if (text.contains('PlatformException') ||
         text.contains('ApiException') ||
         text.contains('10') ||

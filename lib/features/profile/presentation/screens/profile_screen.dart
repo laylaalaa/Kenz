@@ -197,42 +197,6 @@ class ProfileScreen extends StatelessWidget {
                   value: gender,
                   isDark: isDark,
                 ),
-
-                const SizedBox(height: 20),
-
-                // Logout Action
-                Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 20),
-                  child: GlassSurface(
-                    borderRadius: BorderRadius.circular(16),
-                    blurIntensity: 12,
-                    elevated: false,
-                    child: ListTile(
-                      contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
-                      leading: Container(
-                        padding: const EdgeInsets.all(8),
-                        decoration: BoxDecoration(
-                          color: Colors.red.withValues(alpha: 0.1),
-                          shape: BoxShape.circle,
-                        ),
-                        child: const Icon(Icons.logout, size: 20, color: Colors.red),
-                      ),
-                      title: Text(
-                        AppLocalizations.of(context)!.log_out,
-                        style: const TextStyle(
-                          fontSize: 15,
-                          fontWeight: FontWeight.bold,
-                          color: Colors.red,
-                        ),
-                      ),
-                      trailing: const Icon(Icons.arrow_forward_ios, size: 14, color: Colors.grey),
-                      onTap: () {
-                        context.read<AuthCubit>().logout();
-                        Navigator.of(context).pushNamedAndRemoveUntil('/login', (route) => false);
-                      },
-                    ),
-                  ),
-                ),
               ],
             ),
           );

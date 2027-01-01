@@ -1,6 +1,6 @@
 import 'package:Kenz/features/products/presentation/screens/cart_screen.dart';
+import 'package:Kenz/features/products/presentation/screens/favourites_screen.dart';
 import 'package:Kenz/features/products/presentation/screens/product_screen.dart';
-import 'package:Kenz/features/products/presentation/screens/search_products_screen.dart';
 import 'package:Kenz/l10n/app_localizations.dart';
 import 'package:Kenz/view_models/nav_view_model.dart';
 import 'package:Kenz/widgets/app_drawer.dart';
@@ -21,7 +21,7 @@ class _MainScreenState extends State<MainScreen> {
 
   final List<Widget> _screens = const [
     ProductsScreen(),
-    SearchProductsScreen(),
+    FavouritesScreen(),
     CartScreen(),
   ];
 
@@ -102,8 +102,9 @@ class _MainScreenState extends State<MainScreen> {
                         label: strings.menu,
                       ),
                       CrystalNavigationBarItem(
-                        icon: Icons.search,
-                        label: strings.search,
+                        icon: Icons.favorite,
+                        unselectedIcon: Icons.favorite_border,
+                        label: strings.favourites,
                       ),
                       CrystalNavigationBarItem(
                         icon: Icons.shopping_cart,

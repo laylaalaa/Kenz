@@ -55,7 +55,7 @@ class AppLocalizationsAr extends AppLocalizations {
       'اضغط على أيقونة القلب على أي منتج لحفظه هنا.';
 
   @override
-  String get my_profile => 'الملف الشخصي';
+  String get my_profile => 'ملفك الشخصي';
 
   @override
   String get edit_profile => 'تعديل الملف الشخصي';

@@ -1,5 +1,3 @@
-// ignore_for_file: duplicate_ignore, use_build_context_synchronously
-
 import 'package:Kenz/core/theme/glass_surface.dart';
 import 'package:Kenz/features/auth/presentation/screens/cubit/auth_cubit.dart';
 import 'package:Kenz/features/auth/presentation/screens/cubit/auth_state.dart';
@@ -379,17 +377,6 @@ class _SignUpScreenState extends State<SignUpScreen> {
                         ),
                       ),
                       const Spacer(),
-                      TextButton(
-                        onPressed: () {},
-                        child: const Text(
-                          'Forgot Password',
-                          style: TextStyle(
-                            color: Color(0xffF04438),
-                            fontSize: 14,
-                            fontWeight: FontWeight.w500,
-                          ),
-                        ),
-                      ),
                     ],
                   ),
                   const SizedBox(height: 30),

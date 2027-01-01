@@ -119,7 +119,7 @@ class _ProductsScreenState extends State<ProductsScreen> {
                         child: GestureDetector(
                           behavior: HitTestBehavior.opaque,
                           onTap: () =>
-                              Navigator.pushNamed(context, '/edit_profile'),
+                              Navigator.pushNamed(context, '/profile'),
                           child: Row(
                             children: [
                               UserAvatar(
