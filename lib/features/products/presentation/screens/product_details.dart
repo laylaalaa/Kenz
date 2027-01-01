@@ -232,7 +232,9 @@ class _ProductDetailsScreenState extends State<ProductDetailsScreen> {
                     ),
                     const SizedBox(height: 8),
                     Text(
-                      product.getLocalizedDescription(context),
+                      product.description.isNotEmpty
+                          ? product.description
+                          : 'High quality product crafted for everyday use.',
                       style: TextStyle(
                         color: isDark ? Colors.grey[300] : Colors.grey[700],
                         height: 1.5,
